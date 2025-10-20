@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primer Proyecto Web</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <img src="assets/29264.png" alt="Fotografía de aves en Sudáfrica" class="header-image">
+            <h1>Bienvenido a mi Mundo de Aves</h1>
+            <p class="header-subtitle">Capturando la belleza de las aves en Sudáfrica</p>
+        </div>
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#acerca">Acerca de</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section id="inicio" class="section">
+            <h2>Bienvenidos a mi Mundo de Aves</h2>
+            <div class="hero">
+                <p class="intro-text">Explorando la asombrosa diversidad de aves en el sur de Sudáfrica, capturando momentos únicos de la vida silvestre en su hábitat natural.</p>
+                <div class="bird-gallery-preview">
+                    <div class="bird-card">
+                        <div class="bird-placeholder">🦅</div>
+                        <h3>Aves Rapaces</h3>
+                        <p>Majestuosas águilas y halcones en pleno vuelo</p>
+                    </div>
+                    <div class="bird-card">
+                        <div class="bird-placeholder">🦩</div>
+                        <h3>Aves Acuáticas</h3>
+                        <p>Flamencos, garzas y más en humedales vírgenes</p>
+                    </div>
+                    <div class="bird-card">
+                        <div class="bird-placeholder">🦚</div>
+                        <h3>Aves del Bosque</h3>
+                        <p>Especies coloridas en los bosques costeros</p>
+                    </div>
+                </div>
+                <button id="saludoBtn" class="btn">Ver Galería Completa</button>
+            </div>
+        </section>
+
+        <section id="acerca" class="section">
+            <h2>Sobre Mí y Mi Pasión por las Aves</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>¡Hola! Soy un apasionado fotógrafo de vida silvestre especializado en la avifauna del sur de Sudáfrica. Desde las majestuosas águilas pescadoras hasta los coloridos pájaros tejedores, mi objetivo es capturar la belleza y diversidad de las aves en su entorno natural.</p>
+                    
+                    <h3>Mi Enfoque</h3>
+                    <p>Utilizo técnicas de fotografía ética, priorizando el bienestar de las aves y su hábitat. Cada imagen cuenta una historia de conservación y respeto por la naturaleza.</p>
+                    
+                    <h3>Especialidades</h3>
+                    <ul class="specialties">
+                        <li>Fotografía de aves en vuelo</li>
+                        <li>Retratos de aves en su hábitat natural</li>
+                        <li>Documentación de comportamientos únicos</li>
+                        <li>Conservación de especies endémicas</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">📷</div>
+                    <p class="image-caption">Fotografiando aves en el Parque Nacional de Garden Route</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section">
+            <h2>Contacto</h2>
+            <form id="contactForm" class="form">
+                <div class="form-group">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" required></textarea>
+                </div>
+                <button type="submit" class="btn">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Mi Primer Proyecto Web</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
